@@ -1,0 +1,29 @@
+.container{
+    background: white;
+    padding-left: 17%;
+    padding-right: 2%;
+    padding: 20px;
+    padding-bottom: 20px;
+
+}
+.large-container{
+    padding-left: 7%;
+}
+.feedgrid{
+    display:flex;
+    
+
+ 
+}
+.feedgrid .container{
+    margin-top: 20px;
+    flex-grow: 4;
+    
+
+}
+@media (max-width:900px) {
+    .large-container , .container{
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
